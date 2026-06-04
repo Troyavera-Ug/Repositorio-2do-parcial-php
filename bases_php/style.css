@@ -1,0 +1,175 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0fdfa;
+    color: #115e59;
+    margin: 0;
+    padding: 0;
+}
+
+.wrapper {
+    width: 90%;
+    margin: 0 auto;
+    max-width: 750px;
+}
+
+header {
+    background-color: #115e59;
+    color: #f0fdfa;
+    padding: 20px 0;
+    border-bottom: 4px solid #ea580c;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+nav {
+    float: right;
+    margin-top: 5px;
+}
+
+nav a {
+    color: #ccfbf1;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ea580c;
+}
+
+nav a.activo {
+    color: #ea580c;
+    border-bottom: 2px solid #ea580c;
+    padding-bottom: 2px;
+}
+
+main {
+    padding: 30px 0;
+}
+
+.alerta-get {
+    background-color: #ccfbf1;
+    color: #115e59;
+    padding: 12px;
+    border: 2px solid #0d9488;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.alerta-get.error {
+    background-color: #fee2e2;
+    color: #991b1b;
+    border-color: #f87171;
+}
+
+.caja-contenido {
+    background-color: #ffffff;
+    padding: 30px;
+    border: 3px solid #115e59;
+    border-radius: 8px;
+}
+
+h1 {
+    color: #115e59;
+    margin-top: 0;
+    border-bottom: 2px dashed #ea580c;
+    padding-bottom: 10px;
+}
+
+.tabla-retro {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.tabla-retro th, .tabla-retro td {
+    padding: 10px;
+    border: 2px solid #115e59;
+    text-align: left;
+}
+
+.tabla-retro th {
+    background-color: #ccfbf1;
+    color: #115e59;
+}
+
+.disponible {
+    color: #16a34a;
+    font-weight: bold;
+}
+
+.mantenimiento {
+    color: #dc2626;
+    font-weight: bold;
+}
+
+form {
+    margin-top: 20px;
+}
+
+.campo-formulario {
+    margin-bottom: 15px;
+}
+
+.campo-formulario label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.campo-formulario input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #115e59;
+    border-radius: 4px;
+    font-size: 16px;
+    color: #115e59;
+}
+
+button {
+    background-color: #ea580c;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+}
+
+button:hover {
+    background-color: #c2410c;
+}
+
+.datos-recibidos {
+    background-color: #ccfbf1;
+    padding: 20px;
+    border: 2px solid #115e59;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.enlace-volver {
+    color: #ea580c;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.enlace-volver:hover {
+    text-decoration: underline;
+}
+
+footer {
+    background-color: #115e59;
+    color: #ccfbf1;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+    font-size: 14px;
+    border-top: 4px solid #ea580c;
+}
